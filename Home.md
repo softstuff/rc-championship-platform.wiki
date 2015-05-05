@@ -3,10 +3,10 @@ Välkomman till rc-championship-platform wiki!
 Det här är ett projekt som ska leverera ett tidtagningssystem till radiostyrda (RC) bil tävlingar.
 
 # Kravlista:
-Ska gå att köra offline.
-Det ska gå att uppdatera systemet.
-Det ska vara enkelt att utöka systemet.
-Det ska finnas en vy för träning och en för tävling.
+* Ska gå att köra offline.
+* Det ska gå att uppdatera systemet.
+* Det ska vara enkelt att utöka systemet.
+* Det ska finnas en vy för träning och en för tävling.
 
 ## Träning
 De bilar som är och har varit på banan under en viss tid ska läggas upp på en förarlista.
