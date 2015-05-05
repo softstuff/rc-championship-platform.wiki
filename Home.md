@@ -23,13 +23,13 @@ Historik av de bästa tider uppdelat per klass för den aktuella banan
 Konceptet är att man har en deltagarlista som man ska importera till en tävling. Deltagarlistan skapas av ett externt system i ett eller flera kända format. En tävling beskrivs av en fil av ett känt format som kan öppnas och stängas i plattformen.
 
 ### Skapa en tävling
-En tävling skapas med en wizzard och resulterar i en fil av ett känt format.
-Välj vilka tävlingsklasser som tävlingen ska innehålla t.ex 1:10 2wd & 1:10 4wd.
-Välj hur lång tid en omgång ska vara.
-Välj hur heatlistan ska sorteras: manuellt, slump eller från kvarl.
-Välj hur kvalet ska gå till.
-Välj hur många omgångar som ska köras.
-Välj hur många finaler som ska köras.
+* En tävling skapas med en wizzard och resulterar i en fil av ett känt format.
+* Välj vilka tävlingsklasser som tävlingen ska innehålla t.ex 1:10 2wd & 1:10 4wd.
+* Välj hur lång tid en omgång ska vara.
+* Välj hur heatlistan ska sorteras: manuellt, slump eller från kvarl.
+* Välj hur kvalet ska gå till.
+* Välj hur många omgångar som ska köras.
+* Välj hur många finaler som ska köras.
 
 ### Förbered tävlingen
 
