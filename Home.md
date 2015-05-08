@@ -57,8 +57,10 @@ Konceptet är att man har en deltagarlista som man ska importera till en tävlin
 * Checka av betalning och licens
 * Hantera audio feedback, mic och text to speech (TTS)
 * Hantera decoder
+
 ### Starta tävlingen
 * Automatisk nedräkning
+
 ### Under tävlingen
 
 ### Under heat
@@ -71,5 +73,6 @@ Konceptet är att man har en deltagarlista som man ska importera till en tävlin
 ### Avsluta tävlingen
 * Generera resultat rapport
 * Generera rapport till SBF
+
 ### Efter tävlingen
 * Skicka tack meddelande och resultat till alla deltagare
