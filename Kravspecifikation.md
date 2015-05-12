@@ -12,12 +12,13 @@
 ## Träning
 * Det ska gå att se på en skärm hur det har gått under träningsvarven
 * Det ska gå att få varvtider upplästa via högtalare
-* Det ska gå att höra om man är inne på sina bästa tider
+* Det ska gå att höra om man är inne på sina bästa varv/tider
 * De bilar som är och har varit på banan under en viss tid ska läggas upp på en förarlista.
 * Bör kunna köras som en tjänst
 
 Förarlistan ska innehålla: 
-* förarensnamn eller transpondernummer
+* Det ska gå att sätta namn och klass till ett transpondernummer
+* förarens namn eller transpondernummer
 * bilens klass
 * senaste varvtid
 * summan av ett konfigurerbart antal av det bästa sammanhängande varven
@@ -26,10 +27,15 @@ Förarlistan ska innehålla:
 Historik av de bästa tider uppdelat per klass för den aktuella banan
 
 ## Tävling
-Konceptet är att man har en deltagarlista som man ska importera till en tävling. Deltagarlistan skapas av ett externt system i ett eller flera kända format. En tävling beskrivs av en fil av ett känt format som kan öppnas och stängas i plattformen.
+En tävling beskrivs av en fil av ett känt format som kan öppnas och stängas i plattformen.
+
+### Deltagarlista
+* Konceptet är att man har en deltagarlista som man ska importera till en tävling. 
+* Deltagarlistan ska kunna skapas av ett externt system i ett eller flera kända format. 
 
 ### Skapa en tävling
-* En tävling skapas med en wizzard och resulterar i en fil av ett känt format.
+En tävling skapas med en guide (wizzard) och resulterar i en fil av ett känt format.
+
 * Välj vilka tävlingsklasser som tävlingen ska innehålla t.ex 1:10 2wd & 1:10 4wd.
 * Välj hur lång tid en omgång ska vara.
 * Välj hur kvalet ska gå till.
@@ -42,9 +48,23 @@ Konceptet är att man har en deltagarlista som man ska importera till en tävlin
 * Välj vart filen som representerar tävlingen ska sparas
 * Välj om tävlingen ska öppnas
 
+#### Heatlista
+
+#### Manuellt
+* Operatören drar deltagare från deltagarlistan in i rätt heat
+
+#### Slump
+* Systemet slumpar ut deltagare för att fylla heaten jämt
+
+#### Kval
+* Alla förare kör några varv och placerat därefter i heaten beroende av resultat
+
+#### Ranking
+?
+
 ### Skapa tävlingsinbjudan
 * Hantera rapport mallar
-* Fill i information om tävlingen
+* Fyll i information om tävlingen
 * Spara tävlingsinbjudan (internt format)
 * Generera public tävlingsinbjudan
 * (Ladda upp till SBF)
@@ -59,15 +79,20 @@ Konceptet är att man har en deltagarlista som man ska importera till en tävlin
 * Hantera decoder
 
 ### Starta tävlingen
-* Automatisk nedräkning
+* ?(Lås heatlistan och deltagarlistan)
 
 ### Under tävlingen
+* Automatiska utrop, typ 3 minuter till start
+
+### Inför heat
+* Automatisk nedräkning, 3,2,1 tuut
 
 ### Under heat
 * Sortera förarlistan
-* Hantera audio feedback, mic och text to speech (TTS)
+* Automatisk nedräkning, 2 minuter kvar att köra
 
 ### Efter heat
+* Automatisk verifiering, bil x är i mål
 * Generera heat rapport (automatiskt och manuellt)
 
 ### Avsluta tävlingen
