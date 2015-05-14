@@ -47,7 +47,6 @@ En tävling skapas med en guide (wizzard) och resulterar i en fil av ett känt f
 * Ange tävlingsdatum och tid
 * Välj vart filen som representerar tävlingen ska sparas
 * Välj om tävlingen ska öppnas
-
 #### Heatlista
 
 #### Manuellt
@@ -58,6 +57,11 @@ En tävling skapas med en guide (wizzard) och resulterar i en fil av ett känt f
 
 #### Kval
 * Alla förare kör några varv och placerat därefter i heaten beroende av resultat
+* hur många kval som skall köras
+* hur många av dessa som räknas
+* om det är round by round (dvs poäng på platsen i en kvalomgång) eller man använder tiden
+* hur man separerar två förare med samma poäng om detta sker på näst bästa poäng, eller poäng av icke räknade rundor eller sluttid på bästa kval
+* bumpningar, hur många som direktkvalar till en final, hur många som går vidare från underfinalerna om det skall tas 3 i toppen och 1 snabbaste tid som skall bumpa till nästa final
 
 #### Ranking
 ?
@@ -90,6 +94,8 @@ En tävling skapas med en guide (wizzard) och resulterar i en fil av ett känt f
 ### Under heat
 * Sortera förarlistan
 * Automatisk nedräkning, 2 minuter kvar att köra
+
+* master och slave kommunicerar med varandra och visar en varning om slaven registrerade ett varv medans mastern missade
 
 ### Efter heat
 * Automatisk verifiering, bil x är i mål
