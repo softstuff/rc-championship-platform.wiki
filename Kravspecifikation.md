@@ -8,6 +8,7 @@
 * Det ska vara enkelt att utöka systemet.
 * Det ska finnas en vy för träning och en för tävling.
 * Det ska gå att komma till banan med en färdig konfigurerad tävling på en usb sticka
+* Det måste gå att köra flera slingor (antenn på banan) samtidigt. För olika banor och som backup för varandra
 
 ## Träning
 * Det ska gå att se på en skärm hur det har gått under träningsvarven
@@ -15,6 +16,8 @@
 * Det ska gå att höra om man är inne på sina bästa varv/tider
 * De bilar som är och har varit på banan under en viss tid ska läggas upp på en förarlista.
 * Bör kunna köras som en tjänst
+* Välj slinga
+* Välj ljud kanal
 
 Förarlistan ska innehålla: 
 * Det ska gå att sätta namn och klass till ett transpondernummer
@@ -63,6 +66,9 @@ En tävling skapas med en guide (wizzard) och resulterar i en fil av ett känt f
 * hur man separerar två förare med samma poäng om detta sker på näst bästa poäng, eller poäng av icke räknade rundor eller sluttid på bästa kval
 * bumpningar, hur många som direktkvalar till en final, hur många som går vidare från underfinalerna om det skall tas 3 i toppen och 1 snabbaste tid som skall bumpa till nästa final
 
+TODO kolla vad detta är:
+Run qualifying based on single fastest run or use qual points. Over 12 different sorting methods and tie-breakers are supporting, including all IFMAR, ROAR, and EFRA rules. When using qual points, all the calculations are updated for you on the fly. Even if you add someone into the program late, they will be properly calculated for the rounds they were not present, and scored higher than any DQ's from those rounds as well.
+
 #### Ranking
 ?
 
@@ -81,6 +87,8 @@ En tävling skapas med en guide (wizzard) och resulterar i en fil av ett känt f
 * Checka av betalning och licens
 * Hantera audio feedback, mic och text to speech (TTS)
 * Hantera decoder
+* Välj vilka slingor som ska vara med och vilken som är master slingan
+* Välj TTS (text to speech) språk
 
 ### Starta tävlingen
 * ?(Lås heatlistan och deltagarlistan)
@@ -94,8 +102,9 @@ En tävling skapas med en guide (wizzard) och resulterar i en fil av ett känt f
 ### Under heat
 * Sortera förarlistan
 * Automatisk nedräkning, 2 minuter kvar att köra
-
 * master och slave kommunicerar med varandra och visar en varning om slaven registrerade ett varv medans mastern missade
+* Det ska gå att diskvalificera en förare
+* Det ska gå att utfärda straff (stop n go)
 
 ### Efter heat
 * Automatisk verifiering, bil x är i mål
