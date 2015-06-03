@@ -68,8 +68,6 @@ A race is created with a wizard and results in a flat file.
 #### Random
 * The system randomly selected participants to fill heats evenly
 
-
-TODO fix google translate
 #### Qualification
 * All drivers drive some laps and based on the race qualification rules are the placed in the heat's dependent on the results
 * How many qualifiers to be run
@@ -89,29 +87,26 @@ Run qualifying based on single fastest run or use qual points. Over 12 different
 * Fill in the information about the contest
 * Save the invitation (internal format)
 * Generating public competition invitation
-* (Upload to SBF)
 
 ### Prepare contest
-* Open a tävlingsfil
-* Upload driver List
-* Manage heats the list, sort, and create report
+* Open a the race flat file
+* Option to upload a file with drivers
+* Manage heat list, sort, and create report
 * Test all transponders
 * Check the payment and license
 * Manage audio feedback, mic and Text to Speech (TTS)
-* Manage Decoder
-* Choose which loops should be involved and which one is the master loop
-* Choose TTS (Text To Speech) Language
+* Manage Decoder, choose which loops should be involved and which one is the master loop
 
 ### Start contest
 *? (Lock heats the list and roster)
 
 ### During the competition
-* Automatic announcements, type 3 minutes to boot
+* Automatic announcements, for example: 3 minutes to start
 
 ### Before heat
 * Automatic countdown 3,2,1 tuut
 
-In ### heats
+### During heat
 * Sort driver list
 * Automatic countdown, 2 minutes left to run
 * Master and Slave are communicating with each other and show a warning if the slave registered a lap while the master missed
@@ -123,8 +118,7 @@ In ### heats
 * Generate Heat Report (automatic and manual)
 
 ### End contest
-* Generate earnings report
-* Generate report to the SBF
+* Generate result report
 
 ### After the competition
 * Send a thank you message and results to all participants
