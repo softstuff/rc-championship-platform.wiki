@@ -1,4 +1,4 @@
-To reach the goal of the project is needed:
+To reach the goal of the project we need:
 
 * A lot of opinions that can help push this project to deliver the correct list of features
 * Some developers that can help with the coding
