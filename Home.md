@@ -1,5 +1,3 @@
-Välkomman till rc-championship-platform wiki!
+Välkomman for RC-championship-platform wiki!
 
-Det här är ett projekt som ska leverera ett tidtagningssystem till radiostyrda (RC) bil tävlingar.
-
-[Kravspecifikation](Kravspecifikation)
+This is a project that will deliver a timing system for radio controlled (RC) car races.
